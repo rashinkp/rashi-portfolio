@@ -1,8 +1,8 @@
 # Rashin KP | Developer Portfolio
 
-Personal portfolio for Rashin KP, a full-stack developer focused on the MERN stack. It presents my professional experience, technical skills, education, and selected projects in a responsive interface with light and dark themes.
+Personal portfolio for Rashin KP, a full-stack software engineer focused on product engineering and applied AI. It presents my professional experience, technical skills, education, and selected projects in a responsive interface with light and dark themes.
 
-[Visit the live portfolio](https://rashinkp.vercel.app/)
+[Visit the live portfolio](https://portfolio.rashinkp001.workers.dev/)
 
 ![Rashin’s portfolio homepage with notebook-style notes and project navigation](docs/images/portfolio-preview.png)
 
@@ -98,9 +98,9 @@ The interface uses ASTRYX components and the neutral theme. Layout, spacing, col
 
 ## Social sharing
 
-The production URL is `https://rashinkp.vercel.app/`. Open Graph and Twitter large-image cards use `public/social-preview.jpg` (1200 × 630). The homepage is prerendered with a canonical URL, profile structured data, robots.txt, and a sitemap.
+The production URL is `https://portfolio.rashinkp001.workers.dev/`. Open Graph and Twitter large-image cards use `public/social-preview.jpg` (1200 × 630). The homepage is prerendered with a canonical URL, profile structured data, robots.txt, and a sitemap.
 
-The `/chat` page has its own metadata and `noindex, follow` in its HTML and Vercel response headers. It stays crawlable so search engines can read that instruction and is excluded from the sitemap. Metadata also updates during client-side navigation. Run `npm run build && npm run test:prerender` to check the deployment output.
+The `/chat` page has its own metadata and `noindex, follow` in its HTML and Cloudflare static asset response headers. It stays crawlable so search engines can read that instruction and is excluded from the sitemap. Metadata also updates during client-side navigation. Run `npm run build && npm run test:prerender` to check the deployment output.
 
 Fonts are self-hosted under `public/fonts/` with their licenses. Project thumbnails use WebP assets; the original PNGs are retained. Chat loads on pointer, keyboard, or click intent rather than automatically during homepage idle time.
 
@@ -115,3 +115,7 @@ Fonts are self-hosted under `public/fonts/` with their licenses. Project thumbna
 The portfolio includes a source-linked résumé chat using ASTRYX chat components, the Vercel AI SDK, Supabase pgvector/Edge Functions, and Gemini. It opens in preview mode until connected. Follow [the chat setup guide](docs/CHAT_SETUP.md) to configure secrets, deploy functions, and upload the reviewed knowledge.
 
 Run `npm run knowledge:prepare` to review the content locally and `npm run test:chat` to check request validation and chunking. Knowledge scripts require Node.js 22.18 or later.
+
+## Cloudflare deployment
+
+Build with `npm ci && npm run build`, then deploy the `dist` static assets with `npx wrangler deploy` using the checked-in config. Only the build output is published. The AI chat is optional; the main portfolio and PDF work without Supabase. The demo links are disabled while their hosting is unavailable. Analytics remain disabled for the new origin until reviewed.

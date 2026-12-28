@@ -29,7 +29,7 @@ export function ProjectsSection() {
                   <Heading level={3} className="text-xl! sm:text-2xl!">{project.name}</Heading>
                   <Text textWrap="pretty" className="text-base! sm:text-lg!">{project.description}</Text>
                   <HStack gap={2} wrap="wrap">
-                    <Button label="Live ↗" aria-label={`View ${project.name} live`} variant="ghost" href={project.live} target="_blank" rel="noopener noreferrer" className="min-h-10!" />
+                    {project.demoAvailable && <Button label="Live ↗" aria-label={`View ${project.name} live`} variant="ghost" href={project.live} target="_blank" rel="noopener noreferrer" className="min-h-10!" />}
                     <Button label="Code ↗" aria-label={`View ${project.name} source code`} variant="ghost" href={project.github} target="_blank" rel="noopener noreferrer" className="min-h-10!" />
                   </HStack>
                 </VStack>

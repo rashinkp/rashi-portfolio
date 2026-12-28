@@ -7,7 +7,7 @@ test('published profiles, project links, email and source destinations are click
   assert.equal(resolveChatLink('https://linkedin.com/in/rashinkp'), 'https://www.linkedin.com/in/rashinkp/')
   assert.equal(resolveChatLink('https://leetcode.com/u/rashinkp/'), 'https://leetcode.com/u/rashinkp/')
   assert.equal(resolveChatLink('https://github.com/rashinkp/byway'), 'https://github.com/rashinkp/byway')
-  assert.equal(resolveChatLink('https://mobilify-two.vercel.app/'), 'https://mobilify-two.vercel.app/')
+  assert.equal(resolveChatLink('https://mobilify-two.vercel.app/'), null)
   assert.equal(resolveChatLink('mailto:rashinkp001@gmail.com'), 'mailto:rashinkp001@gmail.com')
   assert.equal(resolveChatLink('rashinkp001@gmail.com'), 'mailto:rashinkp001@gmail.com')
   assert.equal(resolveChatLink('/#contact'), '/#contact')

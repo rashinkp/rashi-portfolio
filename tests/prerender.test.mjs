@@ -51,7 +51,7 @@ test('homepage HTML contains the portfolio before JavaScript executes', () => {
 
 test('chat has its own app shell rather than pre-rendered homepage content', () => {
   assert.match(chat, /<title>Ask Rashin \| Portfolio<\/title>/)
-  assert.match(chat, /rel="canonical" href="https:\/\/rashinkp.vercel.app\/chat"/)
+  assert.match(chat, /rel="canonical" href="https:\/\/portfolio.rashinkp001.workers.dev\/chat"/)
   assert.doesNotMatch(chat, /data-prerendered|<h1\b|application\/ld\+json/)
 })
 
@@ -82,8 +82,8 @@ test('chat is excluded from search without blocking crawlers or noindexing the h
 
 test('social previews and locally served fonts are included in the deployment', async () => {
   for (const html of [home, chat]) {
-    assert.match(html, /property="og:image" content="https:\/\/rashinkp.vercel.app\/social-preview.jpg"/)
-    assert.match(html, /name="twitter:image" content="https:\/\/rashinkp.vercel.app\/social-preview.jpg"/)
+    assert.match(html, /property="og:image" content="https:\/\/portfolio.rashinkp001.workers.dev\/social-preview.jpg"/)
+    assert.match(html, /name="twitter:image" content="https:\/\/portfolio.rashinkp001.workers.dev\/social-preview.jpg"/)
     assert.match(html, /name="twitter:card" content="summary_large_image"/)
     assert.match(html, /property="og:image:width" content="1200"/)
     assert.match(html, /property="og:image:height" content="630"/)
@@ -121,7 +121,7 @@ test('HTML assets and search discovery files are present in the deployment', asy
   const website = [...home.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)]
     .map(([, json]) => JSON.parse(json)).find(item => item['@type'] === 'WebSite')
   assert.equal(website?.name, 'Rashin KP')
-  assert.equal(website?.url, 'https://rashinkp.vercel.app/')
+  assert.equal(website?.url, 'https://portfolio.rashinkp001.workers.dev/')
   assert.match(home, /rel="icon" type="image\/png" sizes="96x96" href="\/favicon.png"/)
   const favicon = await readFile(new URL('favicon.png', output))
   assert.equal(favicon.subarray(1, 4).toString(), 'PNG')

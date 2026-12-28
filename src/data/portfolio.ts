@@ -20,6 +20,7 @@ export const featuredProjects = [
     imageHeight: 667,
     imageAlt: 'focusebuddy dashboard with a work session timer, water tracking, and daily activity',
     live: 'https://focusebuddy.vercel.app/',
+    demoAvailable: false,
     github: 'https://github.com/rashinkp/focusebuddy',
   },
   {
@@ -34,6 +35,7 @@ export const featuredProjects = [
     imageHeight: 553,
     imageAlt: 'ByWay learning platform landing page',
     live: 'https://byway-3yj3.onrender.com/',
+    demoAvailable: false,
     github: 'https://github.com/rashinkp/byway',
   },
   {
@@ -48,6 +50,7 @@ export const featuredProjects = [
     imageHeight: 540,
     imageAlt: 'Mobilify electronics storefront landing page',
     live: 'https://mobilify-two.vercel.app/',
+    demoAvailable: false,
     github: 'https://github.com/rashinkp/mobilify',
   },
 ]

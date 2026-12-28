@@ -1,9 +1,9 @@
-export const siteUrl = 'https://rashinkp.vercel.app'
+export const siteUrl = 'https://portfolio.rashinkp001.workers.dev'
 
 export const routeMetadata = {
   home: {
-    title: 'Rashin KP | Full-stack Product Engineer',
-    description: 'Rashin KP, full-stack product engineer building AI-powered hiring workflows. Explore product modernization, reusable interfaces, and integrations at Offrolls.',
+    title: 'Rashin KP | Software Engineer | Full-Stack',
+    description: 'Rashin KP, full-stack software engineer building SaaS products with TypeScript, Node.js, React, MySQL, and AI integrations.',
     url: `${siteUrl}/`,
     robots: 'index, follow',
   },

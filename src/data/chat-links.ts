@@ -11,7 +11,7 @@ function canonicalUrl(value: string) {
 
 const publishedLinks = [
   ...Object.values(publicContactLinks).filter(url => url.startsWith('https:')),
-  ...featuredProjects.flatMap(project => [project.live, project.github]),
+  ...featuredProjects.flatMap(project => project.demoAvailable ? [project.live, project.github] : [project.github]),
   ...additionalProjects.map(project => project.github),
 ]
 const allowedLinks = new Map(publishedLinks.map(url => [canonicalUrl(url), url]))

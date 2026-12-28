@@ -6,11 +6,11 @@ import { Text } from '@astryxdesign/core/Text'
 import { List, ListItem } from '@astryxdesign/core/List'
 
 const contributions = [
-  'Built WhatsApp candidate screening with adaptive follow-ups.',
-  'Building interview recording and review with Recall.ai.',
-  'Contributed to resume intake, profile prefilling, and candidate summaries.',
-  'Modernized the frontend and backend with reusable UI and modular TypeScript architecture.',
-  'Set up Sentry, Langfuse, and PostHog for error tracking, AI evaluation, and product insights.',
+  'Build and maintain recruitment SaaS workflows across React interfaces, TypeScript/Node.js APIs and MySQL.',
+  'Develop AI-powered résumé and candidate workflows, including MCP integrations with scoped access and approval flows.',
+  'Integrate Google and Microsoft calendars through OAuth and external messaging services.',
+  'Build business workflows, dashboards, billing and multilingual interfaces.',
+  'Improve system reliability and performance through testing, efficient API/database operations and deployment practices.',
 ]
 
 export function ExperienceSection() {
