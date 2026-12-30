@@ -11,7 +11,7 @@ export function HeroSection() {
   const title = (
     <VStack gap={3} hAlign="center" className="relative z-10 w-full text-center col-span-2 order-3 py-2 md:order-none md:py-24 md:gap-5">
       <Heading level={1} type="display-1" justify="center" className="text-2xl! md:text-5xl! font-heading!">hey, I’m Rashin KP</Heading>
-      <Text weight="bold" justify="center" className="text-base! md:text-xl!">PRODUCT ENGINEER<span className="hidden md:inline"> · </span><br className="md:hidden" />BUILDER · DESIGNER</Text>
+      <Text weight="bold" justify="center" className="text-base! md:text-xl!">FULL-STACK DEVELOPER<span className="hidden md:inline"> · </span><br className="md:hidden" />BUILDER · DESIGNER</Text>
       <HStack gap={2} wrap="wrap" hAlign="center">
         <Button label="Explore my work ↗" variant="primary" size="sm" href="#projects" className="min-h-10! px-3! text-sm! md:min-h-12! rounded-full!" />
         <Button label="Say hello" variant="ghost" size="sm" href="#contact" className="min-h-10! px-3! text-sm! md:min-h-12!" />
